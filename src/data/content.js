@@ -175,6 +175,32 @@ const img = (name) => ({ type: 'image', src: `/media/img/${name}.webp` })
 
 export const workGroups = [
   {
+    id: 'client-edits',
+    title: 'Client Video Edits & Ads',
+    tool: 'Talking-head edits · product ads · trailers',
+    description: 'Edits for creators and e-commerce brands: kinetic captions, animated titles, on-screen proof and voiceover product ads that turn raw footage into scroll-stopping content.',
+    items: [
+      { ...v('edit-princeton-127k'), title: 'Princeton Epps: “$127K in her first month”', client: 'Princeton Epps' },
+      { ...v('edit-princeton-3-types-credit'), title: 'Princeton Epps: “3 Types of Credit People”', client: 'Princeton Epps' },
+      { ...v('ad-magnetic-bottle-bag'), title: 'Magnetic Bottle Bag ad: VO, captions & neon icons', client: 'Magnetic Bag Company' },
+      { ...v('edit-ownit-trailer'), title: 'OWN IT: VO₂ max episode trailer', client: 'OWN IT', landscape: true },
+    ],
+  },
+  {
+    id: 'motion',
+    title: 'Motion Graphics & Animated Explainers',
+    tool: 'Motion design · animated reels',
+    description: 'Animated explainers, tutorial reels and product films: on-brand motion graphics that make complex ideas easy to follow.',
+    items: [
+      { ...v('motion-anvoner-faq-friday'), title: 'Anvoner Law: #FAQFriday on Lasting Power of Attorney', client: 'Anvoner Law' },
+      { ...v('motion-pickleball-partner'), title: 'Pickleball tutorial: doubles teamwork', client: 'Pickleball coaching' },
+      { ...v('motion-pickleball-net-player'), title: 'Pickleball tutorial: don’t hit to the net player', client: 'Pickleball coaching' },
+      { ...v('motion-pickleball-serve-backhand'), title: 'Pickleball tutorial: serve to the backhand', client: 'Pickleball coaching' },
+      { ...v('motion-avetech-saas-film'), title: 'Ave Tech: “What if work ran itself?” SaaS film', client: 'Ave Tech', landscape: true },
+      { ...v('motion-shopify-commercial'), title: 'E-commerce commercial (Shopify spec ad)', client: 'Spec ad concept', landscape: true },
+    ],
+  },
+  {
     id: 'ai-reels',
     title: 'AI Video Reels',
     tool: 'AI voice, visuals & motion',

@@ -28,8 +28,8 @@ export default function Work() {
             Selected work <span className="muted">that propels brands forward</span>
           </h2>
           <p className="lead">
-            {workCount} pieces across AI reels, CapCut edits, Kickstarter ads, AI product videos, graphic design and
-            branding. Tap any piece to view it full size.
+            {workCount} pieces across client video edits, motion graphics, AI reels, CapCut edits, Kickstarter ads, AI
+            product videos, graphic design and branding. Tap any piece to view it full size.
           </p>
         </Reveal>
 
